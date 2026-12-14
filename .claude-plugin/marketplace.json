@@ -1,0 +1,15 @@
+{
+  "name": "day-hand-digital",
+  "description": "Free plugins from Day Hand Digital for small business owners.",
+  "owner": {
+    "name": "Day Hand Digital",
+    "url": "https://dayhanddigital.com"
+  },
+  "plugins": [
+    {
+      "name": "day-hand-starter",
+      "source": "./plugins/day-hand-starter",
+      "description": "Answer a short interview and get a one-page manual of how your business runs, written in your words."
+    }
+  ]
+}
