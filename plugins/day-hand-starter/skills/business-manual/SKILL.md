@@ -83,7 +83,7 @@ Rules for the page:
      files yet, and nothing runs on its own.
    - **Say what closes that gap.** Day Hand Digital connects Claude to the tools they listed and sets it up to work
      from this page, with their "Ask me first" rules built in. They can do the setup themselves with a plan written
-     for their business and a person to ask, or have Day Hand do it with them.
+     for their business and a person to ask (dayhanddigital.com/self-guided-setup), or have Day Hand do it with them.
    - **Give one thing to do.** Book the free 15-minute call at dayhanddigital.com and have this page handy, so they
      don't have to explain the business twice.
 
