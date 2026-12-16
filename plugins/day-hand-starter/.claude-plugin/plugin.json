@@ -1,7 +1,7 @@
 {
   "name": "day-hand-starter",
   "displayName": "Day Hand Starter",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Answer a short interview and get a one-page manual of how your business runs, written in your words, that Claude can work from in every chat.",
   "author": { "name": "Day Hand Digital", "url": "https://dayhanddigital.com" }
 }

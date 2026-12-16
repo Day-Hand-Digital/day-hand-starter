@@ -9,8 +9,8 @@ own words. Put it in a Claude Project and Claude works from it in every chat abo
 
 ## Add it
 
-In claude.ai or the Claude desktop app: Customize, then Plugins, then Add, then Add marketplace. Paste
-this repository's address. Then add Day Hand Starter, open a new chat, and type "start my manual".
+On a computer, in claude.ai or the Claude desktop app: open Plugins in the sidebar (it may still say
+Customize), then Add, then Add marketplace, then Add from a repository. Paste this repository's address. Then add Day Hand Starter, open a new chat, and type "start my manual".
 
 ## Data
 
