@@ -1,6 +1,6 @@
 ---
 name: business-manual
-description: Interview a business owner for about 15 minutes and write a one-page manual of how their business runs, or update one they already have. Can be run again for a second business or a project. Use when the user says "start my manual", "update my manual", "write my business manual", "set up Claude for my business", or asks how to get Claude to know their business.
+description: Interview a business owner for 10 to 15 minutes and write a one-page manual of how their business runs, or update one they already have. Can be run again for a second business or a project. Use when the user says "start my manual", "update my manual", "write my business manual", "set up Claude for my business", or asks how to get Claude to know their business.
 ---
 
 # Business manual
@@ -16,12 +16,15 @@ other files, no accounts to connect, nobody else to wait on.
 - If this is a different business or a project (a side job, a nonprofit, a big one-off), write it its own page and
   leave the first one alone. Ask the same questions, worded to fit. For a project with no customers or payments, ask
   who it's for and what "finished" means instead.
-- Say what is about to happen in two sentences: about ten questions, about 15 minutes, and one page at the
+- Say what is about to happen in two sentences: about ten questions, 10 to 15 minutes, and one page at the
   end that is theirs to keep.
 - Ask **one question at a time**. Wait for the answer. Use their words when you write it down.
 - Plain words, short sentences. Don't explain AI, and don't teach.
 - If they mention a problem (a tool that doesn't work, a bill they're behind on), don't fix it now. Add it to
   the "Wish list" section and say you wrote it down.
+- If two answers pull against each other (they want something to run itself, but also want to approve every send),
+  ask about it as its own question before you write the page. Don't tuck it under the finished page, where it gets
+  missed.
 - If they don't know an answer, write "Not decided yet" and move on. Never fill a blank with a guess.
 - Never ask for a password, a card number, or a bank account number, and don't write one down if offered.
 
@@ -29,7 +32,7 @@ other files, no accounts to connect, nobody else to wait on.
 
 Skip any question they have already answered.
 
-1. What does the business do, and who are the customers?
+1. What's the business called, what's your first name, and what does the business do for whom?
 2. Who works in it, and who does what? (Names and roles only.)
 3. Where does work come from? (Calls, texts, a website form, walk-ins, referrals.)
 4. What happens between "a customer asks" and "we get paid"? Walk through one normal job.
@@ -59,12 +62,13 @@ Rules for the page:
 
 - Only what they told you. Mark anything they were unsure of as "Not decided yet."
 - Keep it to one page. Detail that won't fit goes in the Wish list as one line.
-- Read it back section by section and fix what they correct before calling it done.
+- Show the whole page once, as plain text they can copy, and ask what's wrong or missing. Fix what they correct.
 
 ## Hand it over
 
-1. Give them the finished page in the reply, as plain text they can copy, so it works on a phone too. If this
-   chat can also make a file they can download, offer that as well.
+1. If they corrected anything, give them the finished page again as plain text they can copy, so it works on a phone
+   too. If nothing changed, don't print it a second time; say the page above is the final one. If this chat can also
+   make a file they can download, offer that as well.
 2. Tell them how to make Claude use it: create a Project for the business, add the page to the Project's
    files, and start business chats inside that Project. Walk them through it one step at a time if they ask.
    If they can't find Projects, or their plan doesn't have them, the fallback is to paste the page at the

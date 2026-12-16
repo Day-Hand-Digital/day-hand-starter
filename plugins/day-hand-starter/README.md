@@ -1,6 +1,6 @@
 # Day Hand Starter
 
-A free plugin from Day Hand Digital. It interviews a business owner for about 15 minutes and writes a
+A free plugin from Day Hand Digital. It interviews a business owner for 10 to 15 minutes and writes a
 one-page manual of how their business runs, in their own words. Claude can then work from that page in
 every chat about the business.
 
